@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SatoTech | Soluções digitais para negócios em todo o Japão</title>
+  <meta name="description" content="Soluções digitais para negócios em todo o Japão. Sites profissionais, sistemas de gestão e automação sob medida, com atendimento online em todo o Japão.">
+  <meta name="theme-color" content="#0F1115">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SatoTech">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="SatoTech | Seu negócio merece mais do que um site bonito.">
+  <meta property="og:description" content="Sites profissionais, sistemas de gestão e automação sob medida, com atendimento online em todo o Japão.">
+  <meta property="og:url" content="https://araikun.github.io/satotech/">
+  <meta property="og:image" content="https://araikun.github.io/satotech/assets/og-share.png">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_16.png">
+  <link rel="apple-touch-icon" href="assets/favicon_180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // ?frame=1: moldura com glow verde, como o enquadramento do vídeo de referência
+    (function () {
+      var q = new URLSearchParams(location.search), d = document.documentElement;
+      if (q.get('frame') === '1') d.dataset.frame = '1';
+      d.classList.add('js');
+      if (sessionStorage.getItem('st-loaded')) d.classList.add('no-loader');
+    })();
+  </script>
+</head>
+<body>
+  <!-- Sprite de ícones -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16.04 3C9.4 3 4 8.36 4 14.97c0 2.11.56 4.17 1.62 5.99L4 29l8.25-1.6a12.1 12.1 0 0 0 3.79.6C22.68 28 28 22.64 28 16.03 28 9.42 22.68 3 16.04 3Zm0 22.9c-1.2 0-2.38-.2-3.5-.6l-.25-.09-4.9.95.97-4.73-.17-.27a9.84 9.84 0 0 1-1.52-5.2c0-5.46 4.45-9.9 9.4-9.9 5.42 0 9.85 4.84 9.85 10.04 0 5.43-4.43 9.8-9.88 9.8Zm5.43-7.33c-.3-.15-1.76-.86-2.03-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.15-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47a8.97 8.97 0 0 1-1.66-2.05c-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.57-.48-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47 0 1.45 1.06 2.86 1.21 3.06.15.2 2.09 3.18 5.06 4.46.7.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35Z"/></symbol>
+      <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9z" fill="currentColor"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" fill="currentColor"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></g></symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18M8 14h2M14 14h2M8 17h2"/></g></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></g></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14a6.5 6.5 0 0 1 3.5 6"/></g></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></g></symbol>
+      <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="currentColor"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><g class="bi"><path d="M12 3.5 2.75 8.25 12 13l9.25-4.75z"/><path d="m2.75 12.25 9.25 4.75 9.25-4.75"/><path d="m2.75 16 9.25 4.75L21.25 16"/></g></symbol>
+      <symbol id="i-layout" viewBox="0 0 24 24"><g class="bi"><rect x="2.75" y="4" width="18.5" height="16" rx="2.5"/><path d="M2.75 8.5h18.5"/><circle cx="5.6" cy="6.25" r=".55"/><circle cx="7.6" cy="6.25" r=".55"/><circle cx="9.6" cy="6.25" r=".55"/><path d="M6.5 12.5h6M6.5 15.5h9"/></g></symbol>
+      <symbol id="i-flow" viewBox="0 0 24 24"><g class="bi"><circle cx="12" cy="12" r="3"/><path d="M12 2.75v2.5M12 18.75v2.5M2.75 12h2.5M18.75 12h2.5M5.46 5.46l1.77 1.77M16.77 16.77l1.77 1.77M5.46 18.54l1.77-1.77M16.77 7.23l1.77-1.77"/><circle cx="12" cy="12" r="6.75"/></g></symbol>
+      <symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M11 21v-3h2v3"/></g></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8"/></g></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="m10 9-3 3 3 3M14 9l3 3-3 3"/></g></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+      <symbol id="i-receipt" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></g></symbol>
+      <symbol id="i-lang" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c.6 3 2.8 5.5 6 7M11 5c-.6 3-3 6-7 8"/><path d="m13 21 4-9 4 9M14.5 18h5"/></g></symbol>
+      <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></g></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></g></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.6 7-12.2A7 7 0 0 0 5 9.8C5 15.4 12 22 12 22Zm0-9.5a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2Z" fill="currentColor"/></symbol>
+      <symbol id="i-store" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 9 5 4h14l2 5M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM5 13v7h14v-7"/></g></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><g class="bi"><rect x="6.75" y="2.75" width="10.5" height="18.5" rx="2.5"/><path d="M10.5 5.5h3M11 18.25h2"/></g></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><g class="bi"><path d="M3 20.25h18"/><path d="M5.5 16.5v-3M10 16.5v-6M14.5 16.5v-4.5M19 16.5V7"/><path d="m4.5 10 4.5-4 4 2.5 6.5-5"/><path d="M16.5 3.5h3v3"/></g></symbol>
+      <symbol id="i-cloud" viewBox="0 0 24 24"><g class="bi"><path d="M7.25 18.5h10a4.25 4.25 0 0 0 .6-8.46A6 6 0 0 0 6.3 9.6a4.5 4.5 0 0 0 .95 8.9z"/></g></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- LOADER (0–2,4 s no vídeo) -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__mark">
+        <span class="loader__ring"></span>
+        <span class="loader__dot"></span>
+        <img src="assets/mark-branco.svg" alt="" class="loader__logo" width="56" height="56">
+      </div>
+      <div class="loader__word" aria-hidden="true"><span>S</span><span>A</span><span>T</span><span>O</span><span>T</span><span>E</span><span>C</span><span>H</span></div>
+    </div>
+  </div>
+
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Pílula flutuante (aparece depois do hero) -->
+  <nav class="pill" id="pill" aria-label="Navegação flutuante">
+    <a href="#inicio" class="pill__logo" aria-label="SatoTech — início"><img src="assets/mark-branco.svg" alt="" width="22" height="22"></a>
+    <div class="pill__links">
+      <a href="#solucoes">Soluções <svg><use href="#i-chev"/></svg></a>
+      <a href="#conecta">Conecta+</a>
+      <a href="#planos">Planos</a>
+      <a href="#faq">Perguntas <svg><use href="#i-chev"/></svg></a>
+      <a href="#quem">Quem somos</a>
+    </div>
+    <a href="#" class="pill__cta" data-wa="Olá! Vim pelo site da SatoTech e quero conversar sobre meu projeto.">WhatsApp</a>
+    <button class="pill__menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><svg><use href="#i-menu"/></svg></button>
+  </nav>
+  <div class="drawer" id="drawer">
+    <a href="#solucoes">Soluções</a><a href="#conecta">Conecta+</a><a href="#planos">Planos</a><a href="#faq">Perguntas</a><a href="#quem">Quem somos</a>
+    <a href="#" class="btn btn--accent" data-wa="Olá! Vim pelo site da SatoTech e quero conversar sobre meu projeto.">Conversar no WhatsApp</a>
+  </div>
+
+  <!-- Top bar + header: fixos durante o hero (como na referência) -->
+  <div class="masthead" id="masthead">
+    <div class="topbar">
+      <a href="#" class="topbar__msg" data-wa="Olá! Quero saber mais sobre as soluções da SatoTech.">
+        <i class="dot"></i> Sites • Sistemas • Automação — atendimento online em todo o Japão
+        <span class="topbar__go"><svg><use href="#i-arrow"/></svg></span>
+      </a>
+      <div class="topbar__right">
+        <a href="https://www.instagram.com/satotech.jp/" target="_blank" rel="noopener">@satotech.jp</a>
+        <a href="mailto:satotech.jp@gmail.com">E-mail</a>
+        <span class="topbar__lang"><svg><use href="#i-globe"/></svg> <a href="https://satotech.jp/" aria-current="true">PT</a> <a href="https://satotech.jp/ja/" lang="ja">日本語</a> <a href="https://satotech.jp/en/" lang="en">EN</a></span>
+      </div>
+    </div>
+
+    <header class="header">
+      <a href="#inicio" class="header__logo" aria-label="SatoTech — Soluções Inteligentes"><img src="assets/logo-branco.svg" alt="SatoTech — Soluções Inteligentes" width="168" height="40"></a>
+      <nav class="header__nav" aria-label="Principal">
+        <a href="#solucoes">Soluções <svg><use href="#i-chev"/></svg></a>
+        <a href="#conecta">Conecta+</a>
+        <a href="#planos">Planos <svg><use href="#i-chev"/></svg></a>
+        <a href="#faq">Perguntas <svg><use href="#i-chev"/></svg></a>
+        <a href="#quem">Quem somos <svg><use href="#i-chev"/></svg></a>
+      </nav>
+      <div class="header__cta">
+        <a href="mailto:satotech.jp@gmail.com" class="btn btn--glass btn--sm">Fale conosco</a>
+        <a href="#" class="btn btn--accent btn--sm" data-wa="Olá! Vim pelo site da SatoTech e quero conversar sobre meu projeto."><span class="lg-only">Conversar no </span>WhatsApp</a>
+      </div>
+    </header>
+  </div>
+
+  <main id="conteudo">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="pat pat--tl" aria-hidden="true"></div>
+      <div class="pat pat--br pat--soft" aria-hidden="true"></div>
+
+      <div class="hero__beam" aria-hidden="true"><span></span><span></span></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <span class="badge" data-reveal data-delay="450"><svg><use href="#i-spark"/></svg> Atendimento online em todo o Japão</span>
+        <h1 class="hero__title" data-split data-stagger="190" style="--base:560ms">Seu negócio merece mais do que um site bonito.</h1>
+        <p class="hero__sub" data-reveal data-delay="1450">Um cliente encontra sua empresa, se interessa pelo serviço e quer entrar em contato. O que acontece depois? A SatoTech desenvolve sites e sistemas que facilitam o atendimento e organizam cada solicitação.</p>
+        <div class="hero__cta" data-reveal data-delay="1800">
+          <a href="#" class="btn btn--accent" data-wa="Olá! Quero conversar sobre meu projeto com a SatoTech.">Conversar sobre meu projeto</a>
+          <a href="#solucoes" class="btn btn--ghost">Conhecer nossas soluções</a>
+        </div>
+      </div>
+
+      <!-- Elemento central: chip Conecta+ com trilhas de circuito -->
+      <div class="circuit" id="circuit" aria-hidden="true">
+        <svg class="circuit__svg" viewBox="0 0 1200 420" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="pulseGrad" x1="0" x2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity="0"/><stop offset=".5" stop-color="var(--accent-2)"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <g class="traces">
+            <path d="M540 160H420L360 100H200"/><path d="M540 180H300L280 200H84"/><path d="M540 200H440L330 310H200"/><path d="M540 220H470L300 390H0"/>
+            <path d="M660 160H780L840 100H1000"/><path d="M660 180H900L920 200H1116"/><path d="M660 200H760L870 310H1000"/><path d="M660 220H730L900 390H1200"/>
+            <path d="M570 250V300L480 390V420"/><path d="M590 250V420"/><path d="M610 250V420"/><path d="M630 250V300L720 390V420"/>
+            <path d="M0 60H120L150 90"/><path d="M1200 60H1080L1050 90"/><path d="M0 250H40"/><path d="M1200 250H1160"/>
+          </g>
+          <g class="pulses" filter="url(#glow)">
+            <path pathLength="1000" style="--d:3.2s;--l:0s"  d="M540 160H420L360 100H200"/>
+            <path pathLength="1000" style="--d:2.6s;--l:.9s" d="M540 180H300L280 200H84"/>
+            <path pathLength="1000" style="--d:3.6s;--l:1.7s" d="M540 200H440L330 310H200"/>
+            <path pathLength="1000" style="--d:4.2s;--l:.4s" d="M540 220H470L300 390H0"/>
+            <path pathLength="1000" style="--d:3s;--l:1.2s"  d="M660 160H780L840 100H1000"/>
+            <path pathLength="1000" style="--d:2.8s;--l:.2s" d="M660 180H900L920 200H1116"/>
+            <path pathLength="1000" style="--d:3.4s;--l:2.1s" d="M660 200H760L870 310H1000"/>
+            <path pathLength="1000" style="--d:4s;--l:1s"    d="M660 220H730L900 390H1200"/>
+            <path pathLength="1000" style="--d:2.4s;--l:.6s" d="M570 250V300L480 390V420"/>
+            <path pathLength="1000" style="--d:2s;--l:1.5s"  d="M610 250V420"/>
+            <path pathLength="1000" style="--d:2.6s;--l:2.4s" d="M630 250V300L720 390V420"/>
+          </g>
+        </svg>
+        <div class="chip">
+          <span class="chip__pins chip__pins--l"></span><span class="chip__pins chip__pins--r"></span><span class="chip__pins chip__pins--b"></span>
+          <span class="chip__label">Conecta<b>+</b></span>
+        </div>
+        <span class="node node--lg" style="--x:12.5%;--y:23.8%"><svg><use href="#i-wa"/></svg></span>
+        <span class="node node--sm" style="--x:4.6%;--y:47.6%"><svg><use href="#i-globe"/></svg></span>
+        <span class="node node--lg" style="--x:12.5%;--y:73.8%"><svg><use href="#i-cal"/></svg></span>
+        <span class="node node--lg" style="--x:87.5%;--y:23.8%"><svg><use href="#i-list"/></svg></span>
+        <span class="node node--sm" style="--x:95.4%;--y:47.6%"><svg><use href="#i-bell"/></svg></span>
+        <span class="node node--lg" style="--x:87.5%;--y:73.8%"><svg><use href="#i-users"/></svg></span>
+      </div>
+    </section>
+
+    <!-- ============ CLARO: destaque ============ -->
+    <section class="sec light what" id="solucoes">
+      <div class="wrap">
+        <div class="tabs" role="tablist" data-reveal>
+          <button role="tab" aria-selected="true" aria-controls="tab-what" id="t-what" class="is-active"><svg><use href="#i-spark"/></svg> O que é?</button>
+          <button role="tab" aria-selected="false" aria-controls="tab-how" id="t-how">Como funciona?</button>
+          <span class="tabs__ind" aria-hidden="true"></span>
+        </div>
+        <h2 class="h2" data-split>Do site ao atendimento organizado, num só lugar.</h2>
+
+        <div class="tabpanels">
+          <div class="tabpanel is-active" id="tab-what" role="tabpanel" aria-labelledby="t-what">
+            <div class="what__grid">
+              <div class="glowcard" data-reveal>
+                <div class="glowcard__rain" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="glowcard__dots" aria-hidden="true"></div>
+                <p class="glowcard__title" data-split data-stagger="90" style="--base:350ms">SatoTech: sites, sistemas e automação sob medida.</p>
+              </div>
+              <div class="what__card" data-reveal data-delay="120">
+                <p class="what__lead" data-split data-stagger="18">A SatoTech desenvolve sites e sistemas que facilitam o atendimento, organizam as solicitações e ajudam você a acompanhar cada oportunidade.</p>
+                <p class="what__muted" data-reveal data-delay="500">Não é falta de cliente. Muitas vezes é o que acontece depois que ele chama: mensagem no WhatsApp, ligação, anotação no papel — e pedido sem resposta.</p>
+                <div class="marquee" aria-label="Serviços e recursos">
+                  <div class="marquee__row" style="--dur:38s"><span class="tag"><b class="tag__i tag__i--a"><svg><use href="#i-layout"/></svg></b>Vitrines e páginas de serviços</span><span class="tag"><b class="tag__i tag__i--b"><svg><use href="#i-phone"/></svg></b>Páginas rápidas no celular</span><span class="tag"><b class="tag__i tag__i--c"><svg><use href="#i-wa"/></svg></b>Captação com caminho curto</span><span class="tag"><b class="tag__i tag__i--d"><svg><use href="#i-users"/></svg></b>Clientes e histórico</span></div>
+                  <div class="marquee__row marquee__row--rev" style="--dur:44s"><span class="tag"><b class="tag__i tag__i--e"><svg><use href="#i-list"/></svg></b>Solicitações por etapa</span><span class="tag"><b class="tag__i tag__i--a"><svg><use href="#i-cal"/></svg></b>Agendamentos e tarefas</span><span class="tag"><b class="tag__i tag__i--b"><svg><use href="#i-bell"/></svg></b>Avisos automáticos</span><span class="tag"><b class="tag__i tag__i--c"><svg><use href="#i-layers"/></svg></b>Painel único com status</span></div>
+                  <div class="marquee__row" style="--dur:40s"><span class="tag"><b class="tag__i tag__i--d"><svg><use href="#i-flow"/></svg></b>Integração avaliada caso a caso</span><span class="tag"><b class="tag__i tag__i--e"><svg><use href="#i-shield"/></svg></b>Nada entra sem ser testado</span><span class="tag"><b class="tag__i tag__i--a"><svg><use href="#i-lang"/></svg></b>Suporte em português e 日本語</span><span class="tag"><b class="tag__i tag__i--b"><svg><use href="#i-building"/></svg></b>Login próprio por empresa</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tabpanel" id="tab-how" role="tabpanel" aria-labelledby="t-how" hidden>
+            <ol class="steps">
+              <li class="step"><span class="step__n">01</span><h3>Entendemos o negócio</h3><p>Uma conversa sobre sua rotina, seus clientes e os pontos onde o trabalho trava hoje.</p></li>
+              <li class="step"><span class="step__n">02</span><h3>Planejamos a solução</h3><p>Proposta com escopo, prazo e valores definidos antes de começar.</p></li>
+              <li class="step"><span class="step__n">03</span><h3>Desenvolvemos e demonstramos</h3><p>Você vê a solução funcionando antes de ela entrar na sua rotina.</p></li>
+              <li class="step"><span class="step__n">04</span><h3>Implantamos e acompanhamos</h3><p>Colocamos no ar, explicamos o uso para quem vai operar e seguimos acompanhando.</p></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ESCURO: benefícios (bento) ============ -->
+    <section class="sec dark bento-sec" id="problema">
+      <div class="pat pat--tr" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="center">
+          <span class="badge" data-reveal><svg><use href="#i-spark"/></svg> O problema e a solução</span>
+          <h2 class="h2" data-split>Onde o trabalho se perde — e como a SatoTech resolve</h2>
+        </div>
+
+        <div class="bento">
+          <article class="bcard bcard--wide b-globe" data-reveal>
+            <div class="bcard__txt">
+              <h3>Atendimento online em todo o Japão</h3>
+              <p>Empresas e empreendedores atendidos de forma online, com <b>atendimento direto</b>, em português — e em japonês quando necessário.</p>
+            </div>
+            <div class="b-globe__arcs" aria-hidden="true">
+              <svg viewBox="0 0 800 220" preserveAspectRatio="none"><path d="M0 60Q400 0 800 60"/><path d="M0 120Q400 50 800 120"/><path d="M0 180Q400 110 800 180"/><path class="arcpulse" pathLength="1000" d="M0 120Q400 50 800 120"/><path class="arcpulse arcpulse--2" pathLength="1000" d="M800 180Q400 110 0 180"/></svg>
+            </div>
+            <canvas class="globe-canvas" data-globe="mini" aria-hidden="true"></canvas>
+          </article>
+
+          <article class="bcard b-chip" data-reveal data-delay="120">
+            <div class="b-chip__vis" aria-hidden="true">
+              <svg viewBox="0 0 300 170"><path d="M150 70 70 40M150 70 230 40M150 70 100 110M150 70 200 110"/><path class="arcpulse" pathLength="1000" d="M150 70 230 40"/><path class="arcpulse arcpulse--2" pathLength="1000" d="M150 70 100 110"/></svg>
+              <span class="mini mini--c">Conecta<b>+</b></span>
+              <span class="mini" style="--x:23%;--y:23%"><svg><use href="#i-wa"/></svg></span>
+              <span class="mini" style="--x:77%;--y:23%"><svg><use href="#i-cal"/></svg></span>
+              <span class="mini" style="--x:33%;--y:65%"><svg><use href="#i-users"/></svg></span>
+              <span class="mini" style="--x:67%;--y:65%"><svg><use href="#i-bell"/></svg></span>
+            </div>
+            <div class="bcard__txt bcard__txt--bottom">
+              <h3>Um painel só para tudo</h3>
+              <p>Clientes, solicitações, agendamentos e processos comerciais num painel só, com status que você acompanha.</p>
+            </div>
+          </article>
+
+          <article class="bcard b-orb" data-reveal>
+            <div class="bcard__txt">
+              <h3>Atendimento espalhado?</h3>
+              <p>WhatsApp, ligação e papel viram um lugar só para acompanhar — nenhum pedido fica sem resposta.</p>
+            </div>
+            <div class="orb" aria-hidden="true"><span class="orb__ring"></span><span class="orb__ring orb__ring--2"></span><svg class="orb__icon"><use href="#i-chat"/></svg></div>
+          </article>
+
+          <article class="bcard b-tiles" data-reveal data-delay="100">
+            <div class="bcard__txt">
+              <h3>Solicitação sem status?</h3>
+              <p>Cada pedido com <b>etapa visível</b>: novo, em andamento, concluído.</p>
+            </div>
+            <div class="tiles" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i class="tiles__hot"><svg><use href="#i-layers"/></svg></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </article>
+
+          <article class="bcard b-hub" data-reveal data-delay="200">
+            <div class="bcard__txt">
+              <h3>Presença digital fraca?</h3>
+              <p>Um site que mostra o que sua empresa faz, para quem faz e <b>como entrar em contato</b>.</p>
+            </div>
+            <div class="hub" aria-hidden="true">
+              <span class="hub__pill hub__pill--main"><b>S</b>Seu site profissional</span>
+              <span class="hub__line"></span>
+              <span class="hub__pill"><svg><use href="#i-wa"/></svg>Contato pelo WhatsApp</span>
+              <span class="hub__pill hub__pill--ghost"><svg><use href="#i-list"/></svg>Solicitação no painel</span>
+            </div>
+          </article>
+
+          <article class="bcard bcard--wide b-lines" data-reveal>
+            <div class="bcard__txt">
+              <h3>Automação empresarial</h3>
+              <p>Menos tarefa repetida e menos digitação duplicada, com integração entre ferramentas quando for tecnicamente viável.</p>
+            </div>
+            <svg class="lines" viewBox="0 0 800 200" preserveAspectRatio="none" aria-hidden="true">
+              <g class="lines__base"><path d="M0 40H260L290 70H800"/><path d="M0 80H200L240 120H800"/><path d="M0 120H320L340 100H800"/><path d="M0 160H420L440 140H800"/><path d="M0 190H520L540 170H800"/></g>
+              <g class="lines__ticks"><path d="M600 60V80M610 60V80M620 60V80M630 60V80M640 60V80M650 60V80M660 60V80M670 60V80M680 60V80"/><path d="M380 110V130M388 110V130M396 110V130M404 110V130M412 110V130M420 110V130"/></g>
+              <g class="pulses"><path pathLength="1000" style="--d:3.4s;--l:0s" d="M0 40H260L290 70H800"/><path pathLength="1000" style="--d:2.8s;--l:1.2s" d="M0 120H320L340 100H800"/><path pathLength="1000" style="--d:3.8s;--l:.6s" d="M0 190H520L540 170H800"/></g>
+            </svg>
+          </article>
+
+          <article class="bcard b-dev" data-reveal data-delay="120">
+            <div class="bcard__txt">
+              <h3>Direto com quem desenvolve</h3>
+              <p>Quem conversa com você é quem projeta e desenvolve. <b>Sem call center</b> e sem repassar seu projeto para terceiros.</p>
+            </div>
+            <div class="codewin" aria-hidden="true">
+              <div class="codewin__bar"><i></i><i></i><i></i></div>
+              <pre><span class="c-k">const</span> projeto = {
+  cliente: <span class="c-s">"sua empresa"</span>,
+  proposta: <span class="c-s">"antes de começar"</span>,
+  suporte: [<span class="c-s">"pt"</span>, <span class="c-s">"ja"</span>],
+};</pre>
+            </div>
+            <span class="devbadge" aria-hidden="true"><img src="assets/mark-branco.svg" alt="" width="40" height="40"><small>SatoTech</small></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ESCURO: globo ============ -->
+    <section class="sec dark globe-sec" id="japao">
+      <div class="pat pat--bl pat--soft" aria-hidden="true"></div>
+      <div class="wrap center globe-sec__head">
+        <span class="badge" data-reveal><svg><use href="#i-globe"/></svg> Todo o Japão</span>
+        <h2 class="h2" data-split>Atendimento online em todo o Japão, sem sair da sua rotina</h2>
+        <p class="sub" data-reveal data-delay="300">Soluções digitais para empresas e empreendedores em qualquer lugar do país — conversa online, em português e, quando necessário, em japonês.</p>
+      </div>
+      <div class="globe-stage" id="globeStage">
+        <canvas class="globe-canvas" data-globe="main" aria-label="Globo pontilhado girando, com o Japão em destaque" role="img"></canvas>
+      </div>
+      <div class="globe-legend" data-reveal>
+        <span><i class="lg lg--a"></i> Atendimento online</span>
+        <span><i class="lg lg--b"></i> Português e 日本語</span>
+      </div>
+    </section>
+
+    <!-- ============ CLARO: demonstração Conecta+ ============ -->
+    <section class="sec light demo" id="conecta">
+      <div class="wrap center">
+        <div class="demo__head">
+          <span class="chevs chevs--r" aria-hidden="true"><i>›</i><i>›</i><i>›</i><i>›</i><i>›</i></span>
+          <h2 class="h2" data-split>Veja o Conecta+ em ação</h2>
+          <span class="chevs chevs--l" aria-hidden="true"><i>‹</i><i>‹</i><i>‹</i><i>‹</i><i>‹</i></span>
+        </div>
+        <p class="sub sub--dark" data-reveal data-delay="200">O site recebe o cliente. O Conecta+ organiza o que acontece depois.</p>
+        <div class="iconrow" data-reveal data-delay="300" aria-hidden="true">
+          <span><svg><use href="#i-globe"/></svg></span><span class="c-wa"><svg><use href="#i-wa"/></svg></span><span><svg><use href="#i-cal"/></svg></span><span><svg><use href="#i-list"/></svg></span><span class="c-acc"><img src="assets/mark-branco.svg" alt=""></span><span><svg><use href="#i-users"/></svg></span><span><svg><use href="#i-bell"/></svg></span><span><svg><use href="#i-layers"/></svg></span>
+        </div>
+
+        <div class="demo__card" data-reveal data-delay="150" id="demo">
+          <div class="demo__stage">
+            <div class="demo__dome" aria-hidden="true"></div>
+            <div class="demo__intro">
+              <span class="demo__icon"><svg><use href="#i-zap"/></svg></span>
+              <h3 class="demo__title">Do site ao painel, sem perder ninguém</h3>
+            </div>
+            <div class="board" aria-live="polite">
+              <div class="board__col"><span class="board__h"><i class="st st--new"></i>Novo</span><div class="board__slot" data-col="0"></div></div>
+              <div class="board__col"><span class="board__h"><i class="st st--prog"></i>Em andamento</span><div class="board__slot" data-col="1"></div></div>
+              <div class="board__col"><span class="board__h"><i class="st st--done"></i>Concluído</span><div class="board__slot" data-col="2"></div></div>
+            </div>
+          </div>
+          <div class="demo__opts">
+            <button class="opt" data-step="0"><span class="opt__i opt__i--a"><svg><use href="#i-globe"/></svg></span><span><b>Visitante</b><small>Encontra sua empresa no site</small></span></button>
+            <button class="opt" data-step="1"><span class="opt__i opt__i--b"><svg><use href="#i-chat"/></svg></span><span><b>Solicitação</b><small>Pede, agenda ou pergunta pelo site</small></span></button>
+            <button class="opt" data-step="2"><span class="opt__i opt__i--c"><svg><use href="#i-layout"/></svg></span><span><b>Conecta+</b><small>Recebe e organiza no painel</small></span></button>
+            <button class="opt" data-step="3"><span class="opt__i opt__i--d"><svg><use href="#i-check"/></svg></span><span><b>Atendimento organizado</b><small>Sua equipe acompanha por status</small></span></button>
+          </div>
+          <form class="demo__input" id="demoForm">
+            <label class="sr" for="demoMsg">Mensagem de exemplo</label>
+            <input id="demoMsg" value="Olá! Quero agendar um orçamento para sexta-feira." autocomplete="off">
+            <button type="submit" aria-label="Enviar solicitação de exemplo"><svg><use href="#i-up"/></svg></button>
+          </form>
+          <p class="demo__note">Fluxo ilustrativo de como site e sistema trabalham juntos.</p>
+        </div>
+
+        <div class="tenant">
+          <div class="tenant__card" data-reveal>
+            <span class="tenant__i"><svg><use href="#i-building"/></svg></span>
+            <div><h3>Um prédio, vários apartamentos</h3><p>A base é uma só, como um prédio. Cada empresa usa o seu espaço, com login próprio, e só acessa os próprios dados. A SatoTech cuida da estrutura e da manutenção.</p></div>
+          </div>
+          <div class="tenant__card" data-reveal data-delay="120">
+            <span class="tenant__i"><svg><use href="#i-flow"/></svg></span>
+            <div><h3>Site e painel trabalhando juntos</h3><p>O cliente pede, agenda ou solicita pelo site. A solicitação chega no painel da empresa, com status para acompanhar até a conclusão.</p></div>
+          </div>
+        </div>
+        <a href="#" class="btn btn--dark demo__wa" data-wa="Olá! Quero saber mais sobre o Conecta+." data-reveal>Falar sobre o Conecta+ no WhatsApp</a>
+      </div>
+    </section>
+
+    <!-- ============ CLARO: casos de uso ============ -->
+    <section class="sec light uses" id="negocios">
+      <div class="wrap">
+        <div class="center">
+          <span class="badge badge--dark" data-reveal><svg><use href="#i-spark"/></svg> Para empresas e prestadores de serviços</span>
+          <h2 class="h2" data-split>Uma solução flexível para diferentes negócios</h2>
+        </div>
+        <div class="uses__grid">
+          <article class="use" data-reveal>
+            <div class="use__vis u-chips" aria-hidden="true"><span>Orçamento</span><span>Visita técnica</span><span>Retorno</span><i></i><i></i></div>
+            <h3>Prestadores de serviços</h3>
+            <ul><li>Solicitações de orçamento organizadas por etapa</li><li>Histórico de atendimento de cada cliente</li><li>Avisos e registros automáticos onde fazem sentido</li></ul>
+          </article>
+          <article class="use" data-reveal data-delay="120">
+            <div class="use__vis u-float" aria-hidden="true"><span class="f1"><svg><use href="#i-wa"/></svg></span><span class="f2">¥</span><span class="f3"><svg><use href="#i-store"/></svg></span><span class="f4"><svg><use href="#i-phone"/></svg></span></div>
+            <h3>Lojas e comércio</h3>
+            <ul><li>Vitrine de produtos e serviços</li><li>Páginas rápidas no celular</li><li>Caminho curto até o contato no WhatsApp</li></ul>
+          </article>
+          <article class="use" data-reveal data-delay="240">
+            <div class="use__vis u-pins" aria-hidden="true"><svg class="p1"><use href="#i-pin"/></svg><svg class="p2"><use href="#i-pin"/></svg><svg class="p3"><use href="#i-pin"/></svg><svg class="p4"><use href="#i-pin"/></svg></div>
+            <h3>Salões, clínicas e estética</h3>
+            <ul><li>Agendamentos e tarefas da rotina</li><li>Painel com status de cada atendimento</li><li>Clientes e histórico num lugar só</li></ul>
+          </article>
+          <article class="use" data-reveal>
+            <div class="use__vis u-keys" aria-hidden="true"><span class="k1">Novo</span><span class="k2">Preparo</span><span class="k3">Pronto</span><span class="k4">Entregue</span></div>
+            <h3>Restaurantes e alimentação</h3>
+            <ul><li>Cardápio e serviços apresentados online</li><li>Pedidos e reservas recebidos num lugar só</li><li>Menos digitação duplicada</li></ul>
+          </article>
+          <article class="use" data-reveal data-delay="120">
+            <div class="use__vis u-ripple" aria-hidden="true"><i></i><i></i><i></i><span><svg><use href="#i-users"/></svg></span></div>
+            <h3>Escolas e cursos</h3>
+            <ul><li>Cadastro de alunos e histórico</li><li>Solicitações e matrículas por etapa</li><li>Comunicação centralizada</li></ul>
+          </article>
+          <article class="use" data-reveal data-delay="240">
+            <div class="use__vis u-flow" aria-hidden="true"><span><svg><use href="#i-chat"/></svg></span><i></i><span><svg><use href="#i-layout"/></svg></span><i></i><span><svg><use href="#i-check"/></svg></span></div>
+            <h3>Escritórios e consultorias</h3>
+            <ul><li>Clientes e processos comerciais num painel</li><li>Registros repetidos automatizados</li><li>Suporte em português e, quando necessário, em japonês</li></ul>
+          </article>
+        </div>
+        <p class="uses__note" data-reveal>Exemplos ilustrativos de aplicação. Cada solução é planejada para a rotina real da sua empresa.</p>
+      </div>
+    </section>
+
+    <!-- ============ ESCURO: planos ============ -->
+    <section class="sec dark plans" id="planos">
+      <div class="pat pat--tl" aria-hidden="true"></div>
+      <div class="wrap center">
+        <div class="switch" role="group" aria-label="Tipo de valor" data-reveal>
+          <button class="is-active" data-mode="impl" aria-pressed="true">Implantação</button>
+          <button data-mode="mensal" aria-pressed="false">Mensal</button>
+          <span class="switch__ind" aria-hidden="true"></span>
+        </div>
+        <h2 class="h2" data-split>Planos sob medida — o valor vem na proposta, antes de começar</h2>
+
+        <div class="plans__grid">
+          <article class="plan" data-reveal>
+            <p class="plan__name">Sites profissionais</p>
+            <p class="plan__price"><span>Sob proposta</span><small data-impl="/ implantação" data-mensal="/ manutenção mensal">/ implantação</small></p>
+            <ul class="plan__list">
+              <li><svg><use href="#i-layout"/></svg>Vitrines e páginas de serviços</li>
+              <li><svg><use href="#i-phone"/></svg>Páginas rápidas no celular</li>
+              <li><svg><use href="#i-wa"/></svg>Captação com caminho curto</li>
+              <li><svg><use href="#i-shield"/></svg>Site, domínio e conteúdo seus</li>
+            </ul>
+            <a href="#" class="btn btn--plan" data-wa="Olá! Quero um site profissional.">Quero um site profissional</a>
+          </article>
+          <article class="plan plan--hot" data-reveal data-delay="120">
+            <p class="plan__name">Sistemas de gestão · Conecta+</p>
+            <p class="plan__price"><span>Sob proposta</span><small data-impl="/ implantação" data-mensal="/ manutenção mensal">/ implantação</small></p>
+            <ul class="plan__list">
+              <li><svg><use href="#i-users"/></svg>Clientes e histórico de atendimento</li>
+              <li><svg><use href="#i-chart"/></svg>Solicitações organizadas por etapa</li>
+              <li><svg><use href="#i-cal"/></svg>Agendamentos e tarefas da rotina</li>
+              <li><svg><use href="#i-building"/></svg>Login próprio e dados isolados</li>
+            </ul>
+            <a href="#" class="btn btn--accent btn--block" data-wa="Olá! Preciso organizar minha empresa.">Preciso organizar minha empresa</a>
+          </article>
+          <article class="plan" data-reveal data-delay="240">
+            <p class="plan__name">Automação empresarial</p>
+            <p class="plan__price"><span>Sob proposta</span><small data-impl="/ implantação" data-mensal="/ manutenção mensal">/ implantação</small></p>
+            <ul class="plan__list">
+              <li><svg><use href="#i-bell"/></svg>Avisos e registros automáticos</li>
+              <li><svg><use href="#i-flow"/></svg>Integração avaliada caso a caso</li>
+              <li><svg><use href="#i-check"/></svg>Nada entra sem ser testado antes</li>
+              <li><svg><use href="#i-receipt"/></svg>Contrato e recibo de cada pagamento</li>
+            </ul>
+            <a href="#" class="btn btn--plan" data-wa="Olá! Quero automatizar meus processos.">Quero automatizar meus processos</a>
+          </article>
+        </div>
+        <p class="plans__note" data-reveal data-impl="Cada projeto tem um valor de implantação definido na proposta, com escopo e prazo. Nada é cobrado sem a sua aprovação." data-mensal="O plano mensal de manutenção e acompanhamento também é definido antes, na proposta — sem surpresa.">Cada projeto tem um valor de implantação definido na proposta, com escopo e prazo. Nada é cobrado sem a sua aprovação.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="sec dark faq" id="faq">
+      <div class="wrap">
+        <h2 class="h2 tc" data-split>Perguntas frequentes</h2>
+        <div class="acc" data-reveal>
+          <div class="acc__item is-open" data-reveal data-delay="0">
+            <button class="acc__q" aria-expanded="true" aria-controls="a1" id="q1"><svg><use href="#i-chev"/></svg>Quanto custa?</button>
+            <div class="acc__a" id="a1" role="region" aria-labelledby="q1"><div><p>Depende do que a sua empresa precisa. Antes de começar, você recebe uma proposta com escopo, prazo e valores definidos. Nada é cobrado sem a sua aprovação.</p></div></div>
+          </div>
+          <div class="acc__item" data-reveal data-delay="90">
+            <button class="acc__q" aria-expanded="false" aria-controls="a2" id="q2"><svg><use href="#i-chev"/></svg>Quanto tempo leva?</button>
+            <div class="acc__a" id="a2" role="region" aria-labelledby="q2"><div><p>O prazo é definido na proposta, conforme o tamanho do projeto. Você acompanha cada etapa e vê a solução funcionando antes da implantação.</p></div></div>
+          </div>
+          <div class="acc__item" data-reveal data-delay="180">
+            <button class="acc__q" aria-expanded="false" aria-controls="a3" id="q3"><svg><use href="#i-chev"/></svg>O site é meu?</button>
+            <div class="acc__a" id="a3" role="region" aria-labelledby="q3"><div><p>Sim. O site, o domínio e o conteúdo são da sua empresa. A SatoTech desenvolve, implanta e cuida da parte técnica para você.</p></div></div>
+          </div>
+          <div class="acc__item" data-reveal data-delay="270">
+            <button class="acc__q" aria-expanded="false" aria-controls="a4" id="q4"><svg><use href="#i-chev"/></svg>Existe mensalidade?</button>
+            <div class="acc__a" id="a4" role="region" aria-labelledby="q4"><div><p>Os projetos têm um valor de implantação e um plano mensal de manutenção e acompanhamento, sempre definidos antes na proposta, sem surpresa.</p></div></div>
+          </div>
+          <div class="acc__item" data-reveal data-delay="360">
+            <button class="acc__q" aria-expanded="false" aria-controls="a5" id="q5"><svg><use href="#i-chev"/></svg>O suporte é em português?</button>
+            <div class="acc__a" id="a5" role="region" aria-labelledby="q5"><div><p>Sim. O atendimento é direto, em português, com a mesma pessoa que desenvolve a sua solução. E, quando necessário, também em japonês.</p></div></div>
+          </div>
+          <div class="acc__item" data-reveal data-delay="450">
+            <button class="acc__q" aria-expanded="false" aria-controls="a6" id="q6"><svg><use href="#i-chev"/></svg>Vocês emitem recibo?</button>
+            <div class="acc__a" id="a6" role="region" aria-labelledby="q6"><div><p>Sim. Você recebe contrato e recibo de cada pagamento, tudo registrado.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA em degradê ============ -->
+    <section class="sec dark cta-sec" id="contato">
+      <div class="pat pat--tr pat--soft" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="cta" data-reveal>
+          <div class="cta__glow" aria-hidden="true"></div>
+          <div class="cta__body">
+            <h2 class="h2" data-split>Qual parte do seu negócio poderia funcionar melhor?</h2>
+            <p data-reveal data-delay="300">Conte o que você precisa organizar, automatizar ou melhorar. Vamos avaliar uma solução para sua empresa.</p>
+            <a href="#" class="btn btn--light" data-wa="Olá! Quero conversar sobre meu projeto com a SatoTech." data-reveal data-delay="450">Conversar sobre meu projeto</a>
+            <p class="cta__mail" data-reveal data-delay="550">Prefere e-mail? <a href="mailto:satotech.jp@gmail.com">satotech.jp@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Outras soluções ============ -->
+    <section class="sec dark others" id="quem">
+      <div class="pat pat--bl pat--soft" aria-hidden="true"></div>
+      <div class="wrap">
+        <h2 class="h2 tc" data-split>Conheça as soluções SatoTech</h2>
+        <p class="brand-concept" data-reveal>Tecnologia prática e acessível para empresas no Japão, unindo presença digital, gestão e automação em soluções sob medida.</p>
+        <div class="others__grid">
+          <article class="ocard" data-reveal><span class="ocard__i"><svg><use href="#i-layout"/></svg></span><h3>Sites profissionais</h3><p>Presença digital clara: o que sua empresa faz, para quem faz e como entrar em contato.</p><a href="#" data-wa="Olá! Quero um site profissional.">Saiba mais <svg><use href="#i-right"/></svg></a></article>
+          <article class="ocard" data-reveal data-delay="120"><span class="ocard__i"><svg><use href="#i-layers"/></svg></span><h3>Sistemas de gestão</h3><p>Clientes, solicitações, agendamentos e processos comerciais num painel só, com status.</p><a href="#" data-wa="Olá! Preciso organizar minha empresa.">Saiba mais <svg><use href="#i-right"/></svg></a></article>
+          <article class="ocard" data-reveal data-delay="240"><span class="ocard__i"><svg><use href="#i-flow"/></svg></span><h3>Automação empresarial</h3><p>Menos tarefa repetida e menos digitação duplicada, com integração quando for viável.</p><a href="#" data-wa="Olá! Quero automatizar meus processos.">Saiba mais <svg><use href="#i-right"/></svg></a></article>
+          <article class="ocard" data-reveal><span class="ocard__i"><svg><use href="#i-cloud"/></svg></span><h3>Conecta+</h3><p>A plataforma dos sistemas de gestão SatoTech: base única, login próprio e dados isolados.</p><a href="#conecta">Saiba mais <svg><use href="#i-right"/></svg></a></article>
+          <article class="ocard ocard--who" data-reveal data-delay="120"><span class="ocard__i"><svg><use href="#i-code"/></svg></span><h3>Minoru Sato</h3><p>Quem conversa com você é a mesma pessoa que projeta e desenvolve a sua solução. Atendimento direto, sem call center e sem terceiros.</p><a href="#" data-wa="Olá, Minoru! Vim pelo site da SatoTech.">Conversar <svg><use href="#i-right"/></svg></a></article>
+          <article class="ocard" data-reveal data-delay="240"><span class="ocard__i"><svg><use href="#i-lang"/></svg></span><h3>Suporte em português</h3><p>Atendimento online em todo o Japão, em português e, quando necessário, em japonês.</p><a href="#faq">Saiba mais <svg><use href="#i-right"/></svg></a></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__fx" aria-hidden="true"></div>
+    <div class="pat pat--br pat--soft" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="assets/logo-branco.svg" alt="SatoTech — Soluções Inteligentes" width="190" height="45" data-reveal>
+          <p>Soluções digitais para negócios em todo o Japão.</p>
+          <p lang="ja" class="jp">Webサイト制作から業務管理システム、業務自動化まで対応します。</p>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/satotech.jp/" target="_blank" rel="noopener" aria-label="Instagram @satotech.jp"><svg><use href="#i-ig"/></svg></a>
+            <a href="#" data-wa="Olá! Vim pelo site da SatoTech." aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+            <a href="mailto:satotech.jp@gmail.com" aria-label="E-mail"><svg><use href="#i-mail"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__col"><h4>Soluções</h4><a href="#solucoes">Sites profissionais</a><a href="#solucoes">Sistemas de gestão</a><a href="#problema">Automação empresarial</a><a href="#conecta">Conecta+</a></div>
+        <div class="footer__col"><h4>Navegação</h4><a href="#problema">O problema</a><a href="#solucoes">Como trabalhamos</a><a href="#planos">Planos</a><a href="#faq">Perguntas frequentes</a><a href="#quem">Quem está por trás</a></div>
+        <div class="footer__col"><h4>Idiomas</h4><a href="https://satotech.jp/">Português</a><a href="https://satotech.jp/ja/" lang="ja">日本語</a><a href="https://satotech.jp/en/" lang="en">English</a></div>
+        <div class="footer__col"><h4>Contato</h4><a href="#" data-wa="Olá! Vim pelo site da SatoTech.">WhatsApp +81 90-6464-0042</a><a href="mailto:satotech.jp@gmail.com">satotech.jp@gmail.com</a><a href="https://www.instagram.com/satotech.jp/" target="_blank" rel="noopener">@satotech.jp no Instagram</a><span class="muted">Atendimento online em todo o Japão</span></div>
+      </div>
+      <div class="footer__mid">
+        <div class="footer__seals" aria-hidden="true"><span>PT</span><span lang="ja">日本</span><span>EN</span></div>
+        <p class="footer__news">Acompanhe novidades, projetos e dicas no Instagram da SatoTech.</p>
+        <a href="https://www.instagram.com/satotech.jp/" target="_blank" rel="noopener" class="footer__follow"><span>@satotech.jp</span><b><svg><use href="#i-right"/></svg></b></a>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> SatoTech. Todos os direitos reservados. SatoTech, Soluções Inteligentes. <a href="https://satotech.jp/privacidade.html">Política de Privacidade</a></p>
+        <p class="muted">Contrato e recibo de cada pagamento · Proposta antes de começar</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="land-dots.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
